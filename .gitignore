@@ -1,0 +1,7 @@
+#environment variable
+.env
+myenv
+# node modules
+node_modules
+# JSON
+package-lock.json
